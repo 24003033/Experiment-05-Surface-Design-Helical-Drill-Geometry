@@ -15,7 +15,8 @@ To create a helical drill-like geometry using curve and surface/solid modelling 
 5. Inspect the resulting helical form and save the model.
 
 ## Output Screenshot
-![Experiment 05 – Helical drill geometry](Screenshots/Experiment-05.webp)
+<img width="1600" height="815" alt="image" src="https://github.com/user-attachments/assets/bcf3d8d5-099b-4d01-90e6-e7d216f76d02" />
+
 
 ## Result
 The helical drill-like model was created and displayed in CATIA.
